@@ -1,0 +1,166 @@
+:root {
+	--bonsai-950: #0b110d;
+	--bonsai-900: #121b14;
+	--bonsai-800: #1c2b20;
+	--bonsai-700: #29402d;
+	--bonsai-500: #587b54;
+	--bonsai-300: #9bb696;
+	--bonsai-100: #dfe9dc;
+	--ink: #050705;
+	--paper: #f3f5ef;
+	--line: rgba(155, 182, 150, 0.24);
+	font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+	color: var(--bonsai-100);
+	background: var(--ink);
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	margin: 0;
+	background: var(--ink);
+}
+
+a {
+	color: inherit;
+}
+
+.home-section {
+	position: relative;
+	overflow: hidden;
+}
+
+.home-kicker {
+	display: inline-block;
+	color: var(--bonsai-100);
+	background: var(--bonsai-700);
+	border: 1px solid var(--line);
+	letter-spacing: 0.12em;
+}
+
+.home-section .btn-primary,
+.home-section .btn-bonsai {
+	color: var(--ink);
+	background: var(--bonsai-300);
+	border-color: var(--bonsai-300);
+}
+
+.home-section .btn-primary:hover,
+.home-section .btn-bonsai:hover {
+	color: var(--paper);
+	background: var(--bonsai-500);
+	border-color: var(--bonsai-500);
+}
+
+.home-section .btn-outline-secondary,
+.home-section .btn-outline-bonsai {
+	color: var(--bonsai-100);
+	border-color: var(--bonsai-500);
+}
+
+.home-section .btn-outline-secondary:hover,
+.home-section .btn-outline-bonsai:hover {
+	color: var(--ink);
+	background: var(--bonsai-300);
+	border-color: var(--bonsai-300);
+}
+
+.hero-section {
+	min-height: 100vh;
+	background:
+		radial-gradient(circle at 78% 28%, rgba(88, 123, 84, 0.2), transparent 28%),
+		linear-gradient(135deg, var(--ink) 0%, var(--bonsai-950) 52%, var(--bonsai-800) 100%);
+}
+
+.hero-section h1 {
+	max-width: 680px;
+	color: var(--paper);
+	letter-spacing: 0.02em;
+}
+
+.hero-section .hero-image {
+	border: 1px solid var(--line);
+	box-shadow: 20px 20px 0 var(--bonsai-700), 0 1rem 3rem rgba(0, 0, 0, 0.45);
+	filter: saturate(0.7) sepia(0.12);
+}
+
+.about-section {
+	background: var(--paper);
+	color: var(--bonsai-950);
+}
+
+.about-section .about-image {
+	border-color: var(--bonsai-700) !important;
+	box-shadow: 14px 14px 0 var(--bonsai-300), 0 1rem 2rem rgba(5, 7, 5, 0.18) !important;
+}
+
+.about-section .about-title {
+	color: var(--bonsai-950);
+}
+
+.about-section .about-role {
+	color: var(--bonsai-700);
+}
+
+.about-section .about-copy {
+	color: #435344 !important;
+}
+
+.projects-section,
+.contact-section {
+	background: var(--bonsai-950);
+	color: var(--paper);
+}
+
+.projects-section .section-title,
+.contact-section .section-title {
+	color: var(--paper);
+}
+
+.projects-section .section-description,
+.contact-section .section-description {
+	color: var(--bonsai-300) !important;
+}
+
+.project-card,
+.contact-card {
+	color: var(--bonsai-100);
+	background: var(--bonsai-900);
+	border: 1px solid var(--line) !important;
+	box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.24) !important;
+}
+
+.project-card .card-title,
+.contact-card .card-title,
+.contact-card .form-label {
+	color: var(--paper);
+}
+
+.project-card .card-text,
+.contact-card .contact-copy {
+	color: var(--bonsai-300) !important;
+}
+
+.project-card .card-img-top,
+.contact-card .contact-image {
+	filter: saturate(0.65) sepia(0.18);
+}
+
+.contact-card .form-control {
+	color: var(--paper);
+	background: var(--bonsai-800);
+	border-color: var(--line);
+}
+
+.contact-card .form-control::placeholder {
+	color: var(--bonsai-300);
+}
+
+.contact-card .form-control:focus {
+	color: var(--paper);
+	background: var(--bonsai-800);
+	border-color: var(--bonsai-300);
+	box-shadow: 0 0 0 0.25rem rgba(155, 182, 150, 0.2);
+}
