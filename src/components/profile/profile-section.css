@@ -20,30 +20,6 @@
   transform: rotate(3deg);
 }
 
-.profile-edition-badge {
-  position: absolute;
-  z-index: 3;
-  top: 3rem;
-  left: -1rem;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 0.4rem 0.65rem;
-  color: white;
-  font-family: "Pixelify Sans", Tahoma, sans-serif;
-  font-size: 0.7rem;
-  font-weight: 700;
-  background: var(--coral);
-  border: 2px solid var(--ink);
-  box-shadow: 0 1px 3px rgb(0 0 0 / 20%);
-  transform: rotate(-6deg);
-}
-
-.profile-edition-badge span + span {
-  color: #fff9c4;
-  font-size: 0.65rem;
-}
-
 .collector-card {
   position: relative;
   padding: 0.75rem;
@@ -86,14 +62,6 @@
   display: flex;
   align-items: center;
   gap: 0.5rem;
-}
-
-.editable-text {
-  border-radius: 2px;
-}
-
-.editable-text:focus {
-  background: #fff9c4;
 }
 
 .profile-name {
@@ -162,46 +130,11 @@
   background: linear-gradient(180deg, #4fc3f7, #81d4fa 55%, #ffe082);
 }
 
-.profile-photo img {
-  display: block;
-  width: 100%;
-  max-height: 22rem;
-  aspect-ratio: 16 / 10;
-  object-fit: cover;
-}
-
 .pixel-avatar {
   width: min(9rem, 45%);
   height: auto;
   filter: drop-shadow(3px 3px 0 rgb(35 31 32 / 45%));
   image-rendering: pixelated;
-}
-
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  clip-path: inset(50%);
-  border: 0;
-}
-
-.profile-upload-button,
-.profile-reset-button {
-  position: absolute;
-  bottom: 0.5rem;
-  z-index: 1;
-}
-
-.profile-upload-button {
-  right: 0.5rem;
-}
-
-.profile-reset-button {
-  left: 0.5rem;
 }
 
 .profile-registration {
@@ -226,19 +159,10 @@
 .profile-bio-heading {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
   margin-bottom: 0.25rem;
   color: var(--hill-dark);
   font-family: "Pixelify Sans", Tahoma, sans-serif;
   font-size: 0.75rem;
-}
-
-.profile-bio-heading span {
-  color: var(--wood);
-  font-family: "Courier New", Courier, monospace;
-  font-size: 0.65rem;
-  text-align: right;
 }
 
 .profile-bio-text {
@@ -344,10 +268,6 @@
 }
 
 @media (max-width: 520px) {
-  .profile-edition-badge {
-    display: none;
-  }
-
   .collector-card {
     padding: 0.5rem;
   }
@@ -387,4 +307,113 @@
     align-items: flex-start;
     flex-direction: column;
   }
+}
+
+.collector-card {
+  background: linear-gradient(135deg, #e2e8f0, #cbd5e1 48%, #94a3b8);
+  border: 5px solid #1e293b;
+  border-radius: 12px;
+  box-shadow: 7px 7px 0 rgb(15 23 42 / 45%);
+}
+
+.collector-card-inner {
+  background: linear-gradient(180deg, #e0f2fe, #dcfce7 52%, #f8fafc);
+  border: 3px solid #2d6a4f;
+  border-radius: 7px;
+}
+
+.profile-card-header {
+  border-bottom-color: rgb(45 106 79 / 40%);
+}
+
+.profile-index {
+  color: #e0f2fe;
+  background: #1b4332;
+  border-radius: 0;
+}
+
+.profile-classification {
+  gap: 0.45rem;
+}
+
+.profile-experience span,
+.profile-experience strong {
+  color: #1b4332;
+}
+
+.profile-type,
+.profile-type-ocean {
+  color: #1b4332;
+  background: #dcfce7;
+  border: 1px solid #1b4332;
+  border-radius: 0;
+}
+
+.profile-type-ocean {
+  background: #e0f2fe;
+}
+
+.profile-photo-frame {
+  background: #e2e8f0;
+  border-color: #64748b;
+}
+
+.profile-photo {
+  background: linear-gradient(180deg, #bae6fd, #dcfce7 55%, #d6c2a3);
+}
+
+.profile-registration {
+  color: #1e293b;
+  background: #cbd5e1;
+  border-top: 1px solid #64748b;
+}
+
+.profile-bio {
+  border-color: #2d6a4f;
+}
+
+.profile-bio-heading,
+.expertise-copy h2,
+.expertise-tag-green {
+  color: #1b4332;
+}
+
+.profile-expertise {
+  background: #f1f5f9;
+  border: 1px solid #94a3b8;
+  padding: 0.35rem 0.7rem;
+}
+
+.expertise-row + .expertise-row {
+  border-top-color: #cbd5e1;
+}
+
+.expertise-icon,
+.expertise-icon-green {
+  color: #1b4332;
+  background: #e0f2fe;
+  border-radius: 0;
+}
+
+.expertise-icon-green {
+  background: #dcfce7;
+}
+
+.expertise-tag {
+  color: #0369a1;
+  background: #e0f2fe;
+  border-color: #0284c7;
+}
+
+.expertise-tag-green {
+  background: #dcfce7;
+  border-color: #1b4332;
+}
+
+.profile-card-footer {
+  border-top-color: #1e293b;
+}
+
+.profile-stack {
+  background: #e0f2fe;
 }

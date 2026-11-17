@@ -188,3 +188,92 @@
     font-size: 0.65rem;
   }
 }
+
+.skills-tabs {
+  padding-top: 0.6rem;
+  background: var(--window-beige);
+  border-bottom-color: var(--window-light);
+}
+
+.skills-tab {
+  color: #1f2937;
+  background: var(--window-beige);
+  border-color: var(--window-light) var(--window-dark) var(--window-dark) var(--window-light);
+  border-radius: 0;
+}
+
+.skills-tab-active {
+  background: #fff;
+  border-bottom-color: #fff;
+}
+
+.skills-content {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 1.25rem;
+  padding: 1rem;
+  background: var(--window-beige);
+}
+
+.skill-ratings {
+  padding: 0.85rem;
+  background: #fff;
+  border: 2px solid;
+  border-color: var(--window-shadow) var(--window-light) var(--window-light) var(--window-shadow);
+}
+
+.skills-subheading {
+  border-bottom-color: #cbd5e1;
+}
+
+.skills-subheading h2,
+.technology-panel > h2 {
+  color: #1b4332;
+}
+
+.skills-computer {
+  color: #1b4332;
+}
+
+.skill-rating-label strong {
+  color: #1b4332;
+}
+
+.progress-track {
+  height: 1.1rem;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.progress-fill {
+  background: repeating-linear-gradient(90deg, #1b4332 0 9px, transparent 9px 12px);
+}
+
+.technology-panel {
+  padding: 0.85rem;
+  background: #e5e2dc;
+  border: 1px solid var(--window-shadow);
+}
+
+.technology-panel > h2 {
+  border-bottom-color: #cbd5e1;
+}
+
+.technology-card {
+  background: #fff;
+  border-color: #94a3b8;
+  box-shadow: none;
+}
+
+.technology-info-green {
+  color: #1b4332;
+}
+
+.technology-info-blue {
+  color: #0369a1;
+}
+
+@media (max-width: 760px) {
+  .skills-content {
+    grid-template-columns: 1fr;
+  }
+}

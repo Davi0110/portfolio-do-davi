@@ -7,50 +7,45 @@ export default function SceneryBackground() {
       <span className="scenery-cloud scenery-cloud-one" />
       <span className="scenery-cloud scenery-cloud-two" />
       <span className="scenery-cloud scenery-cloud-three" />
-      <span className="scenery-hill scenery-hill-back" />
-      <span className="scenery-hill scenery-hill-front" />
-      <svg className="scenery-palm" viewBox="0 0 24 28" fill="none">
-        <rect x="10" y="14" width="4" height="14" fill="#6D4C41" />
-        <rect x="11" y="14" width="1" height="14" fill="#8D6E63" />
-        <rect x="4" y="8" width="16" height="4" fill="#2E7D32" />
-        <rect x="2" y="10" width="4" height="4" fill="#388E3C" />
-        <rect x="18" y="10" width="4" height="4" fill="#388E3C" />
-        <rect x="6" y="5" width="12" height="3" fill="#4CAF50" />
+      <svg className="scenery-landscape" viewBox="0 0 1440 720" preserveAspectRatio="none">
+        <path d="M-50 520 220 160 510 520Z" fill="#64748b" />
+        <path d="m220 160-85 110 40 15 30-30 30 35 40-30 30 10Z" fill="#f8fafc" />
+        <path d="m320 520 360-410 360 410Z" fill="#475569" />
+        <path d="M680 110 560 248l50 17 45-40 40 50 50-40 55 13Z" fill="#fff" />
+        <path d="m860 520 330-375 330 375Z" fill="#526071" />
+        <path d="m1190 145-100 115 45 15 40-35 40 40 40-35 35 15Z" fill="#f8fafc" />
+        <path d="M0 450q360-70 760-5t680-30v305H0Z" fill="#2d6a4f" />
+        <path d="M0 485q480-50 920 5t520-25v255H0Z" fill="#1b4332" />
+        <path d="M410 432q55 23 20 50t65 50q35 20-5 43h50q35-25-5-50t-65-45q35-28-35-48Z" fill="#c2a887" />
+        <path d="M1060 445q-50 25-15 55t-60 55h40q50-30 15-57t45-53Z" fill="#c2a887" />
+        <g fill="#143627">
+          <path d="m90 360-35 135h70Zm85 20-30 125h60Zm95 40-25 85h50Zm910-48-32 130h64Zm105-32-37 117h74Zm90 30-30 100h60Z" />
+          <path d="M85 495h10v18H85Zm86 10h8v15h-8Zm95 5h8v14h-8Zm905-8h8v16h-8Zm105-7h10v18h-10Zm90 13h8v15h-8Z" fill="#4e342e" />
+        </g>
+        <path d="M0 555q360-20 720 3t720-13v175H0Z" fill="#234e37" />
+        <path className="scenery-water" d="M0 572q380-20 740 4t700-12v156H0Z" fill="url(#stream-gradient)" />
+        <path d="M0 572q380-20 740 4t700-12v10q-360 22-700 18T0 582Z" fill="#e0f7fa" opacity=".78" />
+        <g fill="#64748b" opacity=".65">
+          <ellipse cx="140" cy="625" rx="14" ry="7" />
+          <ellipse cx="320" cy="610" rx="16" ry="8" />
+          <ellipse cx="510" cy="638" rx="12" ry="6" />
+          <ellipse cx="690" cy="615" rx="18" ry="8" />
+          <ellipse cx="880" cy="630" rx="15" ry="7" />
+          <ellipse cx="1090" cy="612" rx="13" ry="6" />
+          <ellipse cx="1270" cy="635" rx="17" ry="8" />
+        </g>
+        <g className="scenery-ripples" stroke="#fff" strokeWidth="2.5" strokeLinecap="round" opacity=".65">
+          <path d="M90 598h80m220 7h105m265-9h100m260 8h110" />
+        </g>
+        <defs>
+          <linearGradient id="stream-gradient" x1="0" y1="560" x2="0" y2="720" gradientUnits="userSpaceOnUse">
+            <stop stopColor="#7dd3fc" />
+            <stop offset=".35" stopColor="#38bdf8" />
+            <stop offset=".75" stopColor="#0284c7" />
+            <stop offset="1" stopColor="#0369a1" />
+          </linearGradient>
+        </defs>
       </svg>
-      <svg className="scenery-giraffe" viewBox="0 0 20 28" fill="none">
-        <rect x="10" y="8" width="4" height="14" fill="#FFCA28" />
-        <rect x="6" y="18" width="10" height="6" fill="#FFCA28" />
-        <rect x="6" y="24" width="2" height="4" fill="#FFB300" />
-        <rect x="14" y="24" width="2" height="4" fill="#FFB300" />
-        <rect x="10" y="4" width="6" height="4" fill="#FFCA28" />
-        <rect x="11" y="2" width="1" height="2" fill="#6D4C41" />
-        <rect x="13" y="2" width="1" height="2" fill="#6D4C41" />
-        <rect x="14" y="5" width="1" height="1" fill="#231F20" />
-        <rect x="11" y="11" width="2" height="2" fill="#D84315" />
-        <rect x="8" y="19" width="2" height="2" fill="#D84315" />
-      </svg>
-      <div className="scenery-ocean" />
-      <div className="scenery-sand">
-        <svg className="scenery-crab" viewBox="0 0 16 12" fill="none">
-          <rect x="4" y="4" width="8" height="5" fill="#FF5722" />
-          <rect x="2" y="2" width="2" height="3" fill="#FF7043" />
-          <rect x="12" y="2" width="2" height="3" fill="#FF7043" />
-          <rect x="5" y="5" width="1" height="1" fill="#fff" />
-          <rect x="10" y="5" width="1" height="1" fill="#fff" />
-          <rect x="2" y="9" width="2" height="2" fill="#D84315" />
-          <rect x="12" y="9" width="2" height="2" fill="#D84315" />
-        </svg>
-        <svg className="scenery-turtle" viewBox="0 0 18 12" fill="none">
-          <rect x="4" y="3" width="9" height="5" fill="#2E7D32" />
-          <rect x="6" y="2" width="5" height="1" fill="#4CAF50" />
-          <rect x="6" y="4" width="2" height="2" fill="#81C784" />
-          <rect x="9" y="4" width="2" height="2" fill="#81C784" />
-          <rect x="13" y="5" width="3" height="3" fill="#A5D6A7" />
-          <rect x="14" y="5" width="1" height="1" fill="#231F20" />
-          <rect x="4" y="8" width="3" height="2" fill="#81C784" />
-          <rect x="10" y="8" width="3" height="2" fill="#81C784" />
-        </svg>
-      </div>
     </div>
   );
 }

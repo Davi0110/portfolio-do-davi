@@ -59,8 +59,16 @@ export const technologies = [
   { icon: '🗄️', name: 'PostgreSQL', info: 'Banco Dados', tone: 'blue' },
 ];
 
+export const profile = {
+  name: 'Davi Coelho Almeida',
+  height: '1.80m',
+  country: 'Brasil',
+  description:
+    'Programador especializado em criar aplicações web criativas, interfaces acessíveis e sistemas robustos. Combina a organização técnica de bancos de dados com a leveza visual da praia e da natureza.',
+};
+
 export const contact = {
-  displayName: 'Lucas Silva',
-  email: 'lucas.dev@ilha.com.br',
+  displayName: profile.name,
+  email: 'davinacasadodavi@gmail.com',
   tagline: '"Codando perto do mar"',
 };

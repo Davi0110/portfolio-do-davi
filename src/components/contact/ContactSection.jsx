@@ -1,10 +1,19 @@
-import { useState } from 'react';
 import { contact } from '../../data/portfolioData';
 import './contact-section.css';
 
-export default function ContactSection({ onNotify }) {
-  const [messageSent, setMessageSent] = useState(false);
+function gmailComposeUrl(subject, body = '') {
+  const url = new URL('https://mail.google.com/mail/');
+  url.search = new URLSearchParams({
+    view: 'cm',
+    fs: '1',
+    to: contact.email,
+    su: subject,
+    body,
+  }).toString();
+  return url.toString();
+}
 
+export default function ContactSection({ onNotify }) {
   const copyEmail = async () => {
     if (!navigator.clipboard) {
       onNotify('A cópia não está disponível neste navegador. Use o endereço de e-mail exibido.');
@@ -22,9 +31,13 @@ export default function ContactSection({ onNotify }) {
 
   const handleSubmit = (event) => {
     event.preventDefault();
-    setMessageSent(true);
-    onNotify('Demonstração: o formulário não transmite dados. Obrigado pela mensagem!');
-    event.currentTarget.reset();
+    const formData = new FormData(event.currentTarget);
+    const name = String(formData.get('name') || '').trim();
+    const senderEmail = String(formData.get('email') || '').trim();
+    const message = String(formData.get('message') || '').trim();
+    const body = `Nome: ${name}\nE-mail: ${senderEmail}\n\nMensagem:\n${message}`;
+
+    window.location.assign(gmailComposeUrl(`Contato pelo portfólio - ${name}`, body));
   };
 
   return (
@@ -33,7 +46,7 @@ export default function ContactSection({ onNotify }) {
         <div className="window-titlebar">
           <span className="window-title" id="contact-title">
             <span aria-hidden="true">🦋</span>
-            {contact.displayName} (Online) — Conversa do MSN Messenger
+            {contact.displayName} — Conversa do MSN Messenger
           </span>
           <span className="window-controls" aria-hidden="true">
             <span className="window-control">_</span>
@@ -44,9 +57,14 @@ export default function ContactSection({ onNotify }) {
 
         <div className="contact-toolbar">
           <div className="contact-actions">
-            <a href={`mailto:${contact.email}`} className="contact-mail-link">📧 Enviar E-mail</a>
             <a
-              href={`mailto:${contact.email}?subject=Envio%20de%20arquivo`}
+              href={gmailComposeUrl('Contato pelo portfólio')}
+              className="contact-mail-link"
+            >
+              📧 Enviar E-mail
+            </a>
+            <a
+              href={gmailComposeUrl('Envio de arquivo', 'Olá, gostaria de enviar um arquivo em anexo.')}
               className="contact-mail-link"
             >
               📁 Enviar Arquivo
@@ -55,7 +73,6 @@ export default function ContactSection({ onNotify }) {
               📋 Copiar E-mail
             </button>
           </div>
-          <span className="contact-online">● Disponível na Praia</span>
         </div>
 
         <div className="contact-body">
@@ -67,10 +84,8 @@ export default function ContactSection({ onNotify }) {
               </p>
               <div>
                 <strong>{contact.displayName} diz:</strong>
-                <p className="contact-status-message" aria-live="polite">
-                  {messageSent
-                    ? 'Mensagem recebida na demonstração local. Para contato real, use o link de e-mail.'
-                    : 'Olá! Deixe seu nome, e-mail e mensagem abaixo para conversarmos sobre projetos, freelas ou oportunidades de trabalho. 🌴'}
+                <p className="contact-status-message">
+                  Olá! Preencha os campos abaixo para abrir uma mensagem no Gmail. 🏔️
                 </p>
               </div>
             </div>
@@ -96,14 +111,14 @@ export default function ContactSection({ onNotify }) {
                 />
               </label>
               <div className="contact-submit-row">
-                <span>Formulário demonstrativo: não envia os dados.</span>
+                <span>O Gmail será aberto com os dados preenchidos.</span>
                 <button className="retro-button contact-submit" type="submit">Enviar</button>
               </div>
             </form>
           </div>
 
           <aside className="contact-profile">
-            <span className="contact-avatar" aria-hidden="true">🦜</span>
+            <span className="contact-avatar" aria-hidden="true">🏔️</span>
             <div>
               <strong>{contact.displayName}</strong>
               <p>{contact.tagline}</p>

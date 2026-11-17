@@ -18,7 +18,6 @@ export default function SkillsSection() {
 
         <div className="skills-tabs" aria-hidden="true">
           <span className="skills-tab skills-tab-active">Geral &amp; Stack</span>
-          <span className="skills-tab">Hardware &amp; Ferramentas</span>
         </div>
 
         <div className="skills-content">

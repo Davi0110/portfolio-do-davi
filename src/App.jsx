@@ -26,7 +26,7 @@ export default function App() {
         <TopNavigation />
         <main className="page-content">
           <section className="home-section" id="inicio">
-            <ProfileSection onNotify={showNotification} />
+            <ProfileSection />
             <WelcomeSection />
           </section>
           <ProjectsSection />

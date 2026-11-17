@@ -1,16 +1,27 @@
-# React + Vite
+# Portfólio Retrô
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portfólio pessoal de página única, desenvolvido com React e Vite e inspirado na interface do Windows XP, em colagens digitais e em arte pixelada. Os textos e dados atuais são exemplos editáveis em `src/data/portfolioData.js`.
 
-Currently, two official plugins are available:
+## Estrutura
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- `src/components/`: componentes e estilos organizados por seção.
+- `src/data/portfolioData.js`: projetos, habilidades e dados de contato.
+- `src/App.jsx`: composição da página.
+- `src/index.css`: estilos e tokens globais.
+- `index.html`: shell da aplicação Vite.
 
-## React Compiler
+## Desenvolvimento
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```sh
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+## Verificação e build
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```sh
+npm run lint
+npm run build
+```
+
+O formulário de contato é demonstrativo e não transmite dados. Para contato real, use o link de e-mail da página.

@@ -49,10 +49,6 @@ export default function ProjectsSection() {
                 type="button"
                 aria-label={`Abrir detalhes do projeto ${project.name}`}
               >
-                <span
-                  className={`project-tape tape ${index === 1 ? 'tape-coral' : ''} ${index === 2 ? 'tape-teal' : ''}`}
-                  aria-hidden="true"
-                />
                 <span className="project-card-meta">
                   <span className={`project-folder-label project-folder-${project.palette}`}>
                     PASTA_0{index + 1}
@@ -61,11 +57,13 @@ export default function ProjectsSection() {
                     {project.status}
                   </span>
                 </span>
-                <span className={`project-art project-art-${project.palette}`}>
-                  <span className="project-emoji" aria-hidden="true">{project.icon}</span>
-                  <span className="project-executable font-mono">{project.executable}</span>
+                <span className="project-file-row">
+                  <span className="project-folder-icon" aria-hidden="true">📁</span>
+                  <span className="project-file-copy">
+                    <span className="project-executable font-mono">{project.executable}</span>
+                    <span className="project-name">{project.name}</span>
+                  </span>
                 </span>
-                <span className="project-name">{project.name}</span>
                 <span className="project-description">{project.description}</span>
                 <span className="project-technologies">
                   {project.technologies.map((technology) => (

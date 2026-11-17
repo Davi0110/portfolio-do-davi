@@ -1,11 +1,11 @@
-import { useState } from 'react';
+import { profile } from '../../data/portfolioData';
 import './profile-section.css';
 
 const defaultAvatar = (
   <svg className="pixel-avatar" viewBox="0 0 32 32" fill="none" aria-hidden="true">
-    <rect x="6" y="7" width="20" height="2" fill="#D7CCC8" />
-    <rect x="9" y="4" width="14" height="3" fill="#BCAAA4" />
-    <rect x="9" y="6" width="14" height="1" fill="#FF7043" />
+    <rect x="6" y="7" width="20" height="2" fill="#1B4332" />
+    <rect x="9" y="4" width="14" height="3" fill="#2D6A4F" />
+    <rect x="9" y="6" width="14" height="1" fill="#F8FAFC" />
     <rect x="9" y="9" width="14" height="11" fill="#FFCCBC" />
     <rect x="8" y="9" width="2" height="5" fill="#4E342E" />
     <rect x="22" y="9" width="2" height="5" fill="#4E342E" />
@@ -15,88 +15,28 @@ const defaultAvatar = (
     <rect x="11" y="13" width="2" height="1" fill="#80DEEA" />
     <rect x="18" y="13" width="2" height="1" fill="#80DEEA" />
     <rect x="14" y="17" width="4" height="1" fill="#D84315" />
-    <rect x="7" y="20" width="18" height="12" fill="#00ACC1" />
-    <rect x="14" y="20" width="4" height="12" fill="#FFE082" />
-    <rect x="9" y="23" width="2" height="2" fill="#FF7043" />
-    <rect x="21" y="25" width="2" height="2" fill="#66BB6A" />
-    <rect x="9" y="28" width="2" height="2" fill="#FFE082" />
+    <rect x="7" y="20" width="18" height="12" fill="#0284C7" />
+    <rect x="14" y="20" width="4" height="12" fill="#F8FAFC" />
+    <rect x="9" y="23" width="2" height="2" fill="#1B4332" />
+    <rect x="21" y="25" width="2" height="2" fill="#2D6A4F" />
+    <rect x="9" y="28" width="2" height="2" fill="#F8FAFC" />
   </svg>
 );
 
-function EditableText({ as: Element = 'p', className = '', initialValue, label }) {
-  const [value, setValue] = useState(initialValue);
-
-  return (
-    <Element
-      className={`editable-text ${className}`}
-      contentEditable
-      suppressContentEditableWarning
-      spellCheck={false}
-      title={`Clique para editar: ${label}`}
-      aria-label={`${label} — clique para editar`}
-      onBlur={(event) => setValue(event.currentTarget.textContent || '')}
-    >
-      {value}
-    </Element>
-  );
-}
-
-export default function ProfileSection({ onNotify }) {
-  const [avatar, setAvatar] = useState('');
-
-  const handlePhotoChange = (event) => {
-    const file = event.target.files?.[0];
-    if (!file) return;
-
-    if (!file.type.startsWith('image/')) {
-      onNotify('Selecione um arquivo de imagem para atualizar a foto.');
-      event.target.value = '';
-      return;
-    }
-
-    const reader = new FileReader();
-    reader.onload = () => {
-      if (typeof reader.result === 'string') {
-        setAvatar(reader.result);
-        onNotify('Foto atualizada na ficha do programador.');
-      } else {
-        onNotify('Não foi possível carregar essa imagem.');
-      }
-    };
-    reader.onerror = () => {
-      onNotify('Não foi possível ler o arquivo de imagem.');
-    };
-    reader.readAsDataURL(file);
-  };
-
-  const resetAvatar = () => {
-    setAvatar('');
-    onNotify('Avatar pixel art padrão restaurado.');
-  };
-
+export default function ProfileSection() {
   return (
     <div className="profile-section">
       <div className="profile-card-wrap">
         <span className="tape profile-tape profile-tape-left" aria-hidden="true" />
         <span className="tape tape-coral profile-tape profile-tape-right" aria-hidden="true" />
-        <div className="profile-edition-badge">
-          <span>★ FICHA DEV ★</span>
-          <span>EDIÇÃO 2003</span>
-        </div>
 
         <article className="collector-card">
           <div className="collector-card-inner">
             <div className="profile-card-header">
               <div>
-                <span className="profile-index">INDEX #042 • HABITAT: PRAIA &amp; ZOO</span>
+                <span className="profile-index">FICHA DE PERFIL • DESENVOLVEDOR</span>
                 <div className="profile-name-row">
-                  <EditableText
-                    as="h1"
-                    className="profile-name"
-                    initialValue="LUCAS SILVA"
-                    label="nome"
-                  />
-                  <span title="Clique no nome para editar" aria-hidden="true">✏️</span>
+                  <h1 className="profile-name">{profile.name}</h1>
                 </div>
               </div>
               <div className="profile-classification">
@@ -110,45 +50,18 @@ export default function ProfileSection({ onNotify }) {
             </div>
 
             <div className="profile-photo-frame">
-              <div className="profile-photo">
-                {avatar ? <img src={avatar} alt="Foto do programador" /> : defaultAvatar}
-              </div>
-              <label className="retro-button profile-upload-button" htmlFor="profile-photo-upload">
-                <span aria-hidden="true">📷</span>
-                <span>Carregar Foto</span>
-              </label>
-              <input
-                className="visually-hidden"
-                id="profile-photo-upload"
-                type="file"
-                accept="image/*"
-                onChange={handlePhotoChange}
-              />
-              {avatar && (
-                <button
-                  className="retro-button profile-reset-button"
-                  onClick={resetAvatar}
-                  type="button"
-                >
-                  👾 Restaurar Pixel
-                </button>
-              )}
+              <div className="profile-photo">{defaultAvatar}</div>
             </div>
 
             <div className="profile-registration">
-              REGISTRO: 042 • DESENVOLVEDOR WEB • ALT: 1.78m • BASE: BRASIL
+              REGISTRO: 042 • DESENVOLVEDOR WEB • ALT: {profile.height} • PAÍS: {profile.country}
             </div>
 
             <div className="profile-bio">
               <div className="profile-bio-heading">
-                <strong>📖 DESCRIÇÃO DO INDEX:</strong>
-                <span>[clique no texto para editar]</span>
+                <strong>📖 DESCRIÇÃO DO PERFIL:</strong>
               </div>
-              <EditableText
-                className="profile-bio-text"
-                initialValue="Programador especializado em criar aplicações web criativas, interfaces acessíveis e sistemas robustos. Combina a organização técnica de bancos de dados com a leveza visual da praia e da natureza."
-                label="descrição"
-              />
+              <p className="profile-bio-text">{profile.description}</p>
             </div>
 
             <div className="profile-expertise">

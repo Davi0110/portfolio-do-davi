@@ -315,3 +315,156 @@
     flex-wrap: wrap;
   }
 }
+
+.projects-window {
+  background: var(--window-beige);
+}
+
+.explorer-menu {
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
+  background: var(--window-beige);
+  border-bottom-color: var(--window-shadow);
+}
+
+.projects-content {
+  padding: 1rem;
+  background: #fff;
+}
+
+.projects-intro {
+  padding-bottom: 0;
+  margin-bottom: 0.75rem;
+  border-bottom: 0;
+}
+
+.project-grid {
+  gap: 0.7rem;
+}
+
+.project-card {
+  justify-content: flex-start;
+  gap: 0.55rem;
+  padding: 0.75rem;
+  background: #fff;
+  border: 1px solid transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.project-card:hover,
+.project-card:focus-visible {
+  background: #e0f2fe;
+  border: 1px dotted #1b4332;
+}
+
+.project-card-meta {
+  margin-bottom: 0;
+}
+
+.project-folder-label,
+.project-folder-forest,
+.project-folder-sunset {
+  color: #1b4332;
+  background: #dcfce7;
+  border-color: #1b4332;
+}
+
+.project-status {
+  color: #1b4332;
+}
+
+.project-status-progress {
+  color: #0369a1;
+}
+
+.project-file-row {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.project-folder-icon {
+  flex: 0 0 auto;
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.project-file-copy {
+  display: grid;
+  min-width: 0;
+  gap: 0.15rem;
+}
+
+.project-executable {
+  overflow: hidden;
+  padding: 0;
+  color: #475569;
+  font-size: 0.65rem;
+  font-weight: 400;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  background: transparent;
+}
+
+.project-name {
+  margin: 0;
+  color: #0f172a;
+  font-size: 0.88rem;
+  line-height: 1.25;
+}
+
+.project-card:hover .project-name {
+  color: #fff;
+  background: #1b4332;
+  text-decoration: none;
+}
+
+.project-description {
+  margin-bottom: 0;
+  color: #334155;
+}
+
+.project-technologies {
+  gap: 0.3rem;
+}
+
+.technology-tag,
+.project-card:nth-child(2) .technology-tag,
+.project-card:nth-child(3) .technology-tag {
+  color: #1b4332;
+  background: #e0f2fe;
+  border-color: #0284c7;
+}
+
+.explorer-status {
+  background: var(--window-beige);
+  border-top-color: var(--window-shadow);
+}
+
+.project-modal-body {
+  background: var(--window-beige);
+}
+
+.project-modal-heading h2 {
+  color: #0f172a;
+}
+
+.project-modal-badge {
+  background: #1b4332;
+}
+
+.project-modal-description {
+  border-color: var(--window-shadow);
+}
+
+.project-modal-tags > span {
+  color: #1b4332;
+  background: #e0f2fe;
+  border-color: #0284c7;
+}
+
+.project-modal-actions {
+  border-top-color: var(--window-shadow);
+}

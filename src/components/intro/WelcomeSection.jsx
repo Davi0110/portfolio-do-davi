@@ -1,9 +1,8 @@
 import './welcome-section.css';
 
 const specialties = [
-  { icon: '🐢', label: 'Código Limpo', color: 'specialty-white' },
-  { icon: '🦜', label: 'Design Retrô', color: 'specialty-yellow' },
-  { icon: '🥥', label: 'Web Full-Stack', color: 'specialty-coral' },
+  { icon: '🏔️', label: 'Código Limpo', color: 'specialty-white' },
+  { icon: '🌲', label: 'Web Full-Stack', color: 'specialty-coral' },
 ];
 
 export default function WelcomeSection() {
@@ -11,7 +10,7 @@ export default function WelcomeSection() {
     <div className="welcome-column">
       <section className="welcome-note collage-paper collage-box">
         <span className="tape tape-teal welcome-tape" aria-hidden="true" />
-        <span className="welcome-label">📌 NOTAS DE CADERNO • BEM-VINDO</span>
+        <span className="welcome-label">📌 CADERNO DE CAMPO • BEM-VINDO</span>
         <h2>Olá! Bem-vindo à minha página pessoal na rede.</h2>
         <p>
           Este portfólio reúne meus projetos de programação em um formato inspirado nos
@@ -49,9 +48,9 @@ export default function WelcomeSection() {
           <p className="terminal-command">C:\Meus Documentos\Portfolio&gt; info.bat</p>
           <p>• Status: Disponível para novos projetos</p>
           <p>• Foco: Desenvolvimento Web &amp; Interfaces</p>
-          <p>• Local: Costa Tropical, Brasil 🌴<span className="blink-cursor">_</span></p>
+          <p>• Local: Minas Gerais, Brasil<span className="blink-cursor">_</span></p>
           <div className="terminal-footer">
-            <span>Dica: Clique no nome na ficha para editar.</span>
+            <span>Dica: Clique em uma pasta para ver os detalhes.</span>
             <a className="retro-button" href="#projetos">Abrir Pastas ▶</a>
           </div>
         </div>
