@@ -1,14 +1,13 @@
-# Portfólio Retrô
+# RetroAlpine OS
 
-Portfólio pessoal de página única, desenvolvido com React e Vite e inspirado na interface do Windows XP, em colagens digitais e em arte pixelada. Os textos e dados atuais são exemplos editáveis em `src/data/portfolioData.js`.
+Portfólio de página única desenvolvido com React e Vite, com interface inspirada em sistemas operacionais clássicos e paisagens alpinas em estilo fotográfico analógico. A página inclui perfil, projetos, contato e temas de iluminação dia, tarde e noite.
 
 ## Estrutura
 
-- `src/components/`: componentes e estilos organizados por seção.
-- `src/data/portfolioData.js`: projetos, habilidades e dados de contato.
-- `src/App.jsx`: composição da página.
-- `src/index.css`: estilos e tokens globais.
-- `index.html`: shell da aplicação Vite.
+- `src/App.jsx`: interface React e interações da página.
+- `src/components/background/alpineLandscapeRenderer.js`: renderização da paisagem em canvas.
+- `src/index.css`: estilos e temas visuais.
+- `index.html`: metadados e shell da aplicação Vite.
 
 ## Desenvolvimento
 
@@ -24,4 +23,4 @@ npm run lint
 npm run build
 ```
 
-O formulário de contato é demonstrativo e não transmite dados. Para contato real, use o link de e-mail da página.
+O botão de contato copia o endereço de e-mail para a área de transferência.
