@@ -349,10 +349,10 @@ export default function App() {
           <div className="mt-2.5 sm:-mt-3 sm:ml-4 paper-cutout p-2.5 shadow-retro rotate-1 relative z-10">
             <div className="flex items-center justify-between border-b border-bark/30 pb-1 mb-1 font-mono text-[9px] text-earth">
               <span>SPECIMEN_NOTE.TXT</span>
-              <span>[REV 4.2]</span>
+              <span>[2 CORÍNTIOS 5:17]</span>
             </div>
             <p className="font-mono text-[11px] text-forest leading-snug">
-              “Código bem estruturado cresce como a laurissilva: raízes profundas e clareza na névoa.”
+              “Logo, todo aquele que está em Cristo se tornou nova criação. A velha vida acabou, e uma nova vida teve início!”
             </p>
           </div>
         </div>
