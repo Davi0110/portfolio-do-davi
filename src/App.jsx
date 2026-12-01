@@ -161,7 +161,7 @@ export default function App() {
     const encodedSubject = encodeURIComponent(`[Fanal Portfolio] ${subject}`);
     const encodedBody = encodeURIComponent(`Nome: ${name}\nE-mail de retorno: ${email}\n\nMensagem:\n${message}`);
     const mailtoUrl = `mailto:${emailAddress}?subject=${encodedSubject}&body=${encodedBody}`;
-    setFormStatus({ type: 'success', mailtoUrl });
+    setFormStatus({ type: 'ready', mailtoUrl });
     window.location.href = mailtoUrl;
   }
 
@@ -171,13 +171,6 @@ export default function App() {
 
   <div className="editorial-grid-overlay" aria-hidden="true"></div>
   <div className="film-grain" aria-hidden="true"></div>
-
-  
-  <aside className="hidden xl:flex fixed left-5 bottom-6 z-20 flex-col gap-2 pointer-events-none select-none" aria-hidden="true">
-    <div className="paper-cutout-translucent px-2.5 py-1.5 shadow-retro-sm text-[11px] font-mono text-forest">
-      <div className="text-earth mt-0.5">HUMIDITY: 94% — DENSE MIST</div>
-    </div>
-  </aside>
 
   
   <header className="sticky top-0 z-40 w-full px-3 sm:px-6 pt-2">
@@ -247,7 +240,7 @@ export default function App() {
         </li>
         <li>
           <a href="#contact" data-nav-link="contact" className="mobile-nav-link block px-3 py-2.5 border border-bark/40 bg-paper text-graphite hover:bg-mist" onClick={() => setMobileMenuOpen(false)}>
-            03. CONTATO — TRANSMISSÃO DIRETA
+            03. CONTATO — MENSAGEM DIRETA
           </a>
         </li>
       </ul>
@@ -263,7 +256,7 @@ export default function App() {
       <div className="flex flex-wrap items-center justify-between gap-2 mb-4 reveal-on-scroll">
         <div className="inline-flex items-center gap-2 paper-cutout px-2.5 py-0.5 shadow-retro-sm font-mono text-[11px] text-forest">
           <span className="bg-forest text-paper px-1.5 py-0.5">SEC.01</span>
-          <span>IDENTIDADE &amp; ARQUITETURA</span>
+          <span>APRESENTAÇÃO PROFISSIONAL</span>
         </div>
       </div>
 
@@ -341,7 +334,6 @@ export default function App() {
             <figcaption className="mt-2 flex items-center justify-between font-mono text-[10px] text-bark">
               <div>
                 <span className="font-semibold text-forest">FIG.00 // RETRATO DE CAMPO</span>
-                <span className="block text-[9px] text-earth">ILHA DA MADEIRA — EXPEDIÇÃO DIGITAL</span>
               </div>
               <svg width="20" height="20" viewBox="0 0 16 16" className="pixel-art shrink-0" aria-hidden="true">
                 <rect x="5" y="1" width="6" height="2" fill="#354735" />
@@ -372,7 +364,7 @@ export default function App() {
             
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-bark/30 pb-2 mb-3.5">
               <span className="font-mono text-[11px] uppercase tracking-wider text-earth">
-                ENGENHEIRO DE SOFTWARE &amp; ARQUITETO DE INTERFACES
+                DESENVOLVEDOR DE SOFTWARE &amp; INTERFACES DIGITAIS
               </span>
               <span className="font-mono text-[10px] bg-mist px-2 py-0.5 border border-bark/40 text-forest">
                 MINAS GERAIS / BRASIL
@@ -380,25 +372,25 @@ export default function App() {
             </div>
 
             <h1 id="about-heading" className="font-serif text-3xl sm:text-4xl lg:text-[42px] text-forest leading-[1.06] tracking-tight mb-3">
-              Davi Coelho Almeida — construindo software com rigor técnico e <span className="italic text-foliage">sensibilidade orgânica.</span>
+              Davi Coelho Almeida — desenvolvimento de software e experiências digitais.
             </h1>
 
             <p className="text-graphite text-xs sm:text-sm leading-relaxed mb-4">
-              Engenheiro de software front-end e arquiteto de interfaces, transformando problemas complexos em sistemas rápidos, acessíveis e memoráveis. Uno engenharia resiliente e visualização de dados.
+              Desenvolvedor focado na construção de aplicações web, interfaces intuitivas e sistemas digitais. Combino engenharia de software, design de interfaces e atenção à experiência do usuário para desenvolver soluções funcionais, eficientes e bem estruturadas.
             </p>
 
             
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-4 pt-3 border-t border-bark/30">
               <div className="bg-mist/60 border border-bark/30 p-2.5">
-                <div className="font-mono text-[10px] text-earth uppercase mb-0.5">[01] ESPECIALIDADES</div>
+                <div className="font-mono text-[10px] text-earth uppercase mb-0.5">[01] Áreas de atuação</div>
                 <p className="text-xs text-forest font-medium leading-snug">
-                  Arquitetura Frontend, Design Systems, Visualização de Dados, Real-Time &amp; Web Performance.
+                  Desenvolvimento front-end, engenharia de interfaces, design systems, visualização de dados e aplicações web.
                 </p>
               </div>
               <div className="bg-mist/60 border border-bark/30 p-2.5">
-                <div className="font-mono text-[10px] text-earth uppercase mb-0.5">[02] ABORDAGEM</div>
+                <div className="font-mono text-[10px] text-earth uppercase mb-0.5">[02] Princípios de desenvolvimento</div>
                 <p className="text-xs text-forest font-medium leading-snug">
-                  Código tipado e testável, acessibilidade nativa (WCAG), zero excessos gratuitos e clareza visual.
+                  Código organizado e tipado, acessibilidade, desempenho, componentização e interfaces consistentes.
                 </p>
               </div>
             </div>
@@ -434,7 +426,7 @@ export default function App() {
                 <span className="inline-block w-2 h-2 bg-forest"></span>
                 <span>STACK TECNOLÓGICA</span>
               </h2>
-              <span className="font-mono text-[10px] text-earth">6 MODULES</span>
+              <span className="font-mono text-[10px] text-earth">4 MODULES</span>
             </div>
 
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
@@ -466,39 +458,13 @@ export default function App() {
               
               <div className="bg-paper border border-bark/60 px-2.5 py-2 hover:border-forest transition-colors flex items-center justify-between gap-2">
                 <div>
-                  <div className="font-sans text-xs font-semibold text-forest">Node.js &amp; Rust</div>
-                  <div className="font-mono text-[9px] text-olive">APIs / CLI / Workers</div>
+                  <div className="font-sans text-xs font-semibold text-forest">Node.js</div>
+                  <div className="font-mono text-[9px] text-olive">APIs / Servidores</div>
                 </div>
                 <svg width="12" height="12" viewBox="0 0 12 12" className="pixel-art text-bark shrink-0" aria-hidden="true">
                   <rect x="2" y="2" width="3" height="3" fill="currentColor" />
                   <rect x="7" y="2" width="3" height="3" fill="currentColor" />
                   <rect x="4" y="7" width="4" height="3" fill="currentColor" />
-                </svg>
-              </div>
-
-              
-              <div className="bg-paper border border-bark/60 px-2.5 py-2 hover:border-forest transition-colors flex items-center justify-between gap-2">
-                <div>
-                  <div className="font-sans text-xs font-semibold text-forest">Canvas &amp; WebGL</div>
-                  <div className="font-mono text-[9px] text-olive">Shaders / D3 / SVG</div>
-                </div>
-                <svg width="12" height="12" viewBox="0 0 12 12" className="pixel-art text-forest shrink-0" aria-hidden="true">
-                  <rect x="1" y="3" width="10" height="6" fill="none" stroke="currentColor" strokeWidth="1.5" />
-                  <rect x="3" y="5" width="2" height="2" fill="currentColor" />
-                  <rect x="7" y="5" width="2" height="2" fill="currentColor" />
-                </svg>
-              </div>
-
-              
-              <div className="bg-paper border border-bark/60 px-2.5 py-2 hover:border-forest transition-colors flex items-center justify-between gap-2">
-                <div>
-                  <div className="font-sans text-xs font-semibold text-forest">PostgreSQL</div>
-                  <div className="font-mono text-[9px] text-olive">Modeling / Redis</div>
-                </div>
-                <svg width="12" height="12" viewBox="0 0 12 12" className="pixel-art text-earth shrink-0" aria-hidden="true">
-                  <rect x="2" y="2" width="8" height="2" fill="currentColor" />
-                  <rect x="2" y="5" width="8" height="2" fill="currentColor" />
-                  <rect x="2" y="8" width="8" height="2" fill="currentColor" />
                 </svg>
               </div>
 
@@ -529,11 +495,11 @@ export default function App() {
             <span>PROJETOS SELECIONADOS</span>
           </div>
           <h2 id="projects-heading" className="ml-2 font-serif text-3xl sm:text-4xl text-forest bg-paper/85 inline-block px-3.5 py-1 border border-bark shadow-retro-sm">
-            Obras &amp; Sistemas <span className="italic text-foliage">Catalogados</span>
+            Projetos &amp; Soluções <span className="italic text-foliage">Desenvolvidas</span>
           </h2>
         </div>
         <p className="paper-cutout-translucent px-3 py-2 font-mono text-[11px] text-forest max-w-md border border-bark/70">
-          Recortes de engenharia de dados, visualização ambiental e interfaces editoriais.
+          Uma seleção de aplicações, sistemas e experimentos que demonstra minhas habilidades em desenvolvimento de software, arquitetura de interfaces e soluções digitais.
         </p>
       </div>
 
@@ -546,7 +512,7 @@ export default function App() {
 
           <div className="flex flex-wrap items-center justify-between gap-2 pb-2 mb-3 border-b border-bark/30 font-mono text-[11px]">
             <span className="font-semibold text-forest">FIG. 01 // DESTAQUE PRINCIPAL</span>
-            <span className="text-earth">2026 • TELEMETRY &amp; GIS</span>
+            <span className="text-earth">TELEMETRIA &amp; GIS</span>
           </div>
 
           
@@ -584,24 +550,11 @@ export default function App() {
             Laurissilva Atlas — Telemetria Microclimática
           </h3>
           <p className="text-xs sm:text-sm text-graphite leading-relaxed mb-3">
-            Visualização geoespacial e séries temporais para estações meteorológicas em florestas de altitude, processando umidade e densidade de neblina em tempo real via SVG/WebGL.
+            Plataforma de visualização geoespacial e monitoramento microclimático. Apresenta dados meteorológicos, umidade e densidade de neblina por meio de mapas interativos e séries temporais.
           </p>
 
           <div className="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-bark/30 font-mono text-[11px]">
-            <div className="flex flex-wrap gap-1.5">
-              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">TypeScript</span>
-              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">React</span>
-              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">D3.js</span>
-              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">Rust WASM</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <a href="https://github.com/henriquevale-dev/laurissilva-atlas" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 border border-forest bg-paper text-forest hover:bg-forest hover:text-paper transition-colors shadow-retro-sm">
-                GITHUB ↗
-              </a>
-              <a href="https://laurissilva-atlas.henriquevale.dev" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 border border-forest bg-forest text-paper hover:bg-foliage transition-colors shadow-retro-sm">
-                DEMO ↗
-              </a>
-            </div>
+            <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">TECNOLOGIAS A CONFIRMAR</span>
           </div>
         </article>
 
@@ -611,7 +564,7 @@ export default function App() {
 
           <div className="flex items-center justify-between pb-2 mb-3 border-b border-bark/30 font-mono text-[11px]">
             <span className="font-semibold text-forest">FIG. 02 // EDITORIAL ENGINE</span>
-            <span className="text-earth">2025</span>
+            <span className="text-earth">EDITORIAL DIGITAL</span>
           </div>
 
           <div className="relative border border-bark bg-mist overflow-hidden mb-3.5">
@@ -642,23 +595,11 @@ export default function App() {
             Folha &amp; Grão — Zine Engine
           </h3>
           <p className="text-xs sm:text-sm text-graphite leading-relaxed mb-3">
-            Diagramação algorítmica que converte Markdown em publicações digitais e PDFs para risografia com grids áureos e dithering analógico.
+            Ferramenta de diagramação editorial que transforma arquivos Markdown em publicações digitais e PDFs, utilizando grids personalizados, composição tipográfica e efeitos visuais inspirados na impressão analógica.
           </p>
 
           <div className="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-bark/30 font-mono text-[11px]">
-            <div className="flex flex-wrap gap-1.5">
-              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">Next.js</span>
-              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">Canvas</span>
-              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">Paged.js</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <a href="https://github.com/henriquevale-dev/folha-e-grao" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 border border-forest bg-paper text-forest hover:bg-forest hover:text-paper transition-colors shadow-retro-sm">
-                GITHUB ↗
-              </a>
-              <a href="https://folha-grao.henriquevale.dev" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 border border-forest bg-forest text-paper hover:bg-foliage transition-colors shadow-retro-sm">
-                DEMO ↗
-              </a>
-            </div>
+            <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">TECNOLOGIAS A CONFIRMAR</span>
           </div>
         </article>
 
@@ -666,7 +607,7 @@ export default function App() {
         <article className="lg:col-span-5 paper-cutout p-4 sm:p-5 shadow-collage project-collage-card rotate-[0.4deg] reveal-on-scroll">
           <div className="flex items-center justify-between pb-2 mb-3 border-b border-bark/30 font-mono text-[11px]">
             <span className="font-semibold text-forest">FIG. 03 // AUDIO &amp; DSP</span>
-            <span className="text-earth">2025</span>
+            <span className="text-earth">AUDIO DIGITAL</span>
           </div>
 
           <div className="relative border border-bark bg-bark overflow-hidden mb-3.5">
@@ -676,11 +617,11 @@ export default function App() {
               <rect x="28" y="26" width="280" height="96" fill="#242C24" stroke="#626A55" strokeWidth="1.5" />
               <path d="M36,74 Q64,30 92,74 T148,74 T204,74 T260,74 T300,74" fill="none" stroke="#D1D0C7" strokeWidth="2" />
               <path d="M36,74 Q78,112 120,74 T204,74 T288,74" fill="none" stroke="#626A55" strokeWidth="1.5" />
-              <text x="38" y="42" fontFamily="'IBM Plex Mono', monospace" fontSize="9" fill="#96968C">GRAIN_CLOUD // 48kHz</text>
+              <text x="38" y="42" fontFamily="'IBM Plex Mono', monospace" fontSize="9" fill="#96968C">GRAIN_CLOUD // AUDIO FIELD</text>
 
               <g transform="translate(324, 26)">
                 <rect x="0" y="0" width="126" height="42" fill="#E9E7DE" />
-                <text x="10" y="16" fontFamily="'IBM Plex Mono', monospace" fontSize="9" fill="#242C24">DENSITY: 78%</text>
+                <text x="10" y="16" fontFamily="'IBM Plex Mono', monospace" fontSize="9" fill="#242C24">DENSITY: FIELD</text>
                 <rect x="10" y="24" width="104" height="6" fill="#96968C" />
                 <rect x="10" y="24" width="80" height="6" fill="#354735" />
 
@@ -697,23 +638,11 @@ export default function App() {
             EcoBotânica — Sintetizador Granular
           </h3>
           <p className="text-xs sm:text-sm text-graphite leading-relaxed mb-3">
-            Instrumento WebAudio que sintetiza gravações de campo (chuva e vento em folhagens) em paisagens sonoras generativas de baixa latência.
+            Instrumento de áudio desenvolvido com Web Audio API que transforma gravações de campo, como chuva e vento, em paisagens sonoras generativas por meio de síntese granular.
           </p>
 
           <div className="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-bark/30 font-mono text-[11px]">
-            <div className="flex flex-wrap gap-1.5">
-              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">WebAudio</span>
-              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">TypeScript</span>
-              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">Worklet</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <a href="https://github.com/henriquevale-dev/ecobotanica-dsp" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 border border-forest bg-paper text-forest hover:bg-forest hover:text-paper transition-colors shadow-retro-sm">
-                GITHUB ↗
-              </a>
-              <a href="https://ecobotanica.henriquevale.dev" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 border border-forest bg-forest text-paper hover:bg-foliage transition-colors shadow-retro-sm">
-                DEMO ↗
-              </a>
-            </div>
+            <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">TECNOLOGIAS A CONFIRMAR</span>
           </div>
         </article>
 
@@ -723,7 +652,7 @@ export default function App() {
 
           <div className="flex flex-wrap items-center justify-between gap-2 pb-2 mb-3 border-b border-bark/30 font-mono text-[11px]">
             <span className="font-semibold text-forest">FIG. 04 // DESIGN SYSTEM &amp; COMPONENT KIT</span>
-            <span className="text-earth">2024–2026 • OPEN SOURCE</span>
+            <span className="text-earth">OPEN SOURCE</span>
           </div>
 
           <div className="relative border border-bark bg-paper overflow-hidden mb-3.5">
@@ -756,12 +685,11 @@ export default function App() {
 
               <text x="450" y="26" fontFamily="'IBM Plex Mono', monospace" fontSize="10" fontWeight="bold" fill="#242C24">03. A11Y AUDIT</text>
               <text x="450" y="62" fontFamily="'Instrument Serif', Georgia, serif" fontSize="28" fill="#242C24">Aa Bb Cc</text>
-              <text x="450" y="82" fontFamily="'Inter', sans-serif" fontSize="11" fill="#41483B">WCAG AAA Contrast 11.4:1</text>
+              <text x="450" y="82" fontFamily="'Inter', sans-serif" fontSize="11" fill="#41483B">COMPONENTES ACESSÍVEIS</text>
               <rect x="450" y="98" width="164" height="102" fill="#354735" />
-              <text x="462" y="122" fontFamily="'IBM Plex Mono', monospace" fontSize="10" fill="#E9E7DE">✓ KEYBOARD NAV</text>
-              <text x="462" y="144" fontFamily="'IBM Plex Mono', monospace" fontSize="10" fill="#E9E7DE">✓ ARIA PATTERNS</text>
-              <text x="462" y="166" fontFamily="'IBM Plex Mono', monospace" fontSize="10" fill="#E9E7DE">✓ ZERO RUNTIME CSS</text>
-              <text x="462" y="188" fontFamily="'IBM Plex Mono', monospace" fontSize="10" fill="#D1D0C7">v3.4.0 RELEASED</text>
+              <text x="462" y="122" fontFamily="'IBM Plex Mono', monospace" fontSize="10" fill="#E9E7DE">COMPONENTES REUTILIZÁVEIS</text>
+              <text x="462" y="144" fontFamily="'IBM Plex Mono', monospace" fontSize="10" fill="#E9E7DE">TOKENS SEMÂNTICOS</text>
+              <text x="462" y="166" fontFamily="'IBM Plex Mono', monospace" fontSize="10" fill="#E9E7DE">PADRÕES DE ACESSIBILIDADE</text>
             </svg>
           </div>
 
@@ -769,24 +697,11 @@ export default function App() {
             Herbário UI — Biblioteca de Componentes Editoriais
           </h3>
           <p className="text-xs sm:text-sm text-graphite leading-relaxed mb-3">
-            Sistema de design open-source inspirado em catálogos botânicos e terminais clássicos, com 32 primitivos acessíveis e tokens semânticos.
+            Biblioteca de componentes e sistema de design open-source inspirado em catálogos botânicos e interfaces clássicas. Reúne componentes reutilizáveis, tokens semânticos e padrões de acessibilidade.
           </p>
 
           <div className="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-bark/30 font-mono text-[11px]">
-            <div className="flex flex-wrap gap-1.5">
-              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">TypeScript</span>
-              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">React Aria</span>
-              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">CSS Tokens</span>
-              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">MIT</span>
-            </div>
-            <div className="flex items-center gap-2">
-              <a href="https://github.com/henriquevale-dev/herbario-ui" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 border border-forest bg-paper text-forest hover:bg-forest hover:text-paper transition-colors shadow-retro-sm">
-                GITHUB ↗
-              </a>
-              <a href="https://herbario-ui.henriquevale.dev" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 border border-forest bg-forest text-paper hover:bg-foliage transition-colors shadow-retro-sm">
-                DEMO ↗
-              </a>
-            </div>
+            <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">TECNOLOGIAS E LICENÇA A CONFIRMAR</span>
           </div>
         </article>
 
@@ -818,7 +733,7 @@ export default function App() {
             </h2>
 
             <p className="text-xs sm:text-sm text-graphite leading-relaxed mb-4">
-              Disponível para liderança frontend, design systems, produtos digitais autorais e consultoria de performance.
+              Aberto a oportunidades de desenvolvimento, projetos colaborativos e experiências que envolvam engenharia de software e design de interfaces.
             </p>
 
             
@@ -846,13 +761,6 @@ export default function App() {
                   <span className="text-xs text-forest">↗</span>
                 </a>
 
-                <a href="https://linkedin.com/in/henriquevale-dev" target="_blank" rel="noopener noreferrer" className="flex items-center justify-between bg-mist/70 border border-bark/50 px-3 py-2 hover:border-forest hover:bg-paper transition-colors group font-mono">
-                  <div>
-                    <span className="block text-[9px] text-earth uppercase">03 // LINKEDIN</span>
-                    <span className="text-xs font-semibold text-forest group-hover:underline">linkedin.com/in/henriquevale-dev</span>
-                  </div>
-                  <span className="text-xs text-forest">↗</span>
-                </a>
               </div>
             </div>
           </div>
@@ -863,8 +771,8 @@ export default function App() {
         <div className="lg:col-span-7 reveal-on-scroll">
           <div className="paper-cutout p-4 sm:p-5 shadow-collage relative">
             <div className="flex items-center justify-between border-b border-bark/30 pb-2 mb-3.5 font-mono text-[11px]">
-              <span className="font-semibold text-forest">TRANSMISSION_FORM.SH</span>
-              <span className="text-earth">VALIDAÇÃO ESTRITA // ENVIO DIRETO</span>
+              <span className="font-semibold text-forest">FORMULÁRIO DE CONTATO</span>
+              <span className="text-earth">ENVIO DE MENSAGEM</span>
             </div>
 
             <form id="contact-form" noValidate={true} className="space-y-3" onSubmit={submitContactForm}>
@@ -893,7 +801,7 @@ export default function App() {
                 <label htmlFor="sender-subject" className="block font-mono text-[11px] font-medium text-forest uppercase mb-1">
                   03. Assunto *
                 </label>
-                <input id="sender-subject" name="subject" type="text" required={true} placeholder="Proposta de Projeto / Consultoria / Colaboração" aria-invalid={fieldErrors.subject ? 'true' : undefined} className={`w-full px-3 py-1.5 bg-paper border border-bark text-graphite font-sans text-sm placeholder:text-stone focus:border-forest focus:bg-white transition-colors ${fieldErrors.subject ? 'field-invalid' : ''}`} />
+                <input id="sender-subject" name="subject" type="text" required={true} placeholder="Ex.: Projeto, oportunidade profissional ou colaboração" aria-invalid={fieldErrors.subject ? 'true' : undefined} className={`w-full px-3 py-1.5 bg-paper border border-bark text-graphite font-sans text-sm placeholder:text-stone focus:border-forest focus:bg-white transition-colors ${fieldErrors.subject ? 'field-invalid' : ''}`} />
                 <p id="error-subject" className={`font-mono text-[10px] text-bark bg-mist px-2 py-0.5 mt-1 border-l-2 border-earth ${fieldErrors.subject ? '' : 'hidden'}`} role="alert">{fieldErrors.subject ? `[ERR] ${fieldErrors.subject}` : ''}</p>
               </div>
 
@@ -902,17 +810,17 @@ export default function App() {
                 <label htmlFor="sender-message" className="block font-mono text-[11px] font-medium text-forest uppercase mb-1">
                   04. Mensagem *
                 </label>
-                <textarea id="sender-message" name="message" rows="3" required={true} placeholder="Descreva o contexto, objetivos e prazos do seu projeto..." aria-invalid={fieldErrors.message ? 'true' : undefined} className={`w-full px-3 py-1.5 bg-paper border border-bark text-graphite font-sans text-sm placeholder:text-stone focus:border-forest focus:bg-white transition-colors resize-y ${fieldErrors.message ? 'field-invalid' : ''}`}></textarea>
+                <textarea id="sender-message" name="message" rows="3" required={true} placeholder="Descreva o contexto, os objetivos e os detalhes da sua proposta..." aria-invalid={fieldErrors.message ? 'true' : undefined} className={`w-full px-3 py-1.5 bg-paper border border-bark text-graphite font-sans text-sm placeholder:text-stone focus:border-forest focus:bg-white transition-colors resize-y ${fieldErrors.message ? 'field-invalid' : ''}`}></textarea>
                 <p id="error-message" className={`font-mono text-[10px] text-bark bg-mist px-2 py-0.5 mt-1 border-l-2 border-earth ${fieldErrors.message ? '' : 'hidden'}`} role="alert">{fieldErrors.message ? `[ERR] ${fieldErrors.message}` : ''}</p>
               </div>
 
               
               <div id="form-status" className={`${formStatus ? '' : 'hidden'} p-2.5 border border-forest bg-mist font-mono text-[11px] text-forest`} role="status" aria-live="polite">
                 {formStatus?.type === 'error' && <><strong>[VALIDATION_HALT]</strong> Corrija os campos assinalados acima antes de transmitir.</>}
-                {formStatus?.type === 'success' && (
+                {formStatus?.type === 'ready' && (
                   <div className="space-y-1.5">
-                    <div><strong>[DISPATCH_READY]</strong> Pacote validado para <u>{emailAddress}</u>.</div>
-                    <div>Abrindo seu cliente de e-mail padrão para concluir o envio autenticado. Caso não abra automaticamente, <a href={formStatus.mailtoUrl} className="underline font-semibold text-foliage">clique aqui para disparar a mensagem ↗</a>.</div>
+                    <div><strong>[ENVIO DIRETO]</strong> Abrindo seu cliente de e-mail para <u>{emailAddress}</u>.</div>
+                    <div>Caso não abra automaticamente, <a href={formStatus.mailtoUrl} className="underline font-semibold text-foliage">use este link para enviar a mensagem ↗</a>.</div>
                   </div>
                 )}
               </div>
@@ -929,9 +837,6 @@ export default function App() {
                   <span>Enviar mensagem</span>
                 </button>
 
-                <span className="font-mono text-[10px] text-earth">
-                  * Transmissão direta autenticada
-                </span>
               </div>
             </form>
           </div>
@@ -943,18 +848,18 @@ export default function App() {
         <div className="paper-cutout px-4 py-4 sm:px-6 sm:py-5 shadow-retro flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
           <div className="space-y-1">
             <div className="font-mono text-[10px] uppercase tracking-widest text-earth">
-              COLOPHON // EDIÇÃO DIGITAL INDEPENDENTE — 2026
+              COLOPHON // PORTFÓLIO DIGITAL — 2026
             </div>
             <div className="font-serif text-xl sm:text-2xl text-forest">
-              Davi Coelho Almeida — Engenharia de Software &amp; Design Editorial
+              Davi Coelho Almeida — Desenvolvimento de Software &amp; Interfaces Digitais
             </div>
             <p className="font-mono text-[11px] text-graphite">
-              Composto entre a névoa da Fanal Forest (32°48'N) e a arquitetura web contemporânea © 2026.
+              Desenvolvido entre a natureza e a arquitetura digital contemporânea. © 2026.
             </p>
           </div>
 
           <div className="flex flex-col items-start md:items-end gap-1.5 font-mono text-[11px] text-forest shrink-0">
-            <span className="px-2 py-0.5 bg-mist border border-bark/60">BUILD: HTML5 / SVG / JS</span>
+            <span className="px-2 py-0.5 bg-mist border border-bark/60">BUILD: HTML5 / CSS / JAVASCRIPT</span>
             <span className="text-earth text-[10px]">EOF // END OF TRANSMISSION</span>
           </div>
         </div>
