@@ -554,7 +554,20 @@ export default function App() {
           </p>
 
           <div className="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-bark/30 font-mono text-[11px]">
-            <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">TECNOLOGIAS A CONFIRMAR</span>
+            <div className="flex flex-wrap gap-1.5">
+              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">TypeScript</span>
+              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">React</span>
+              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">D3.js</span>
+              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">Rust WASM</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <a href="https://github.com/henriquevale-dev/laurissilva-atlas" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 border border-forest bg-paper text-forest hover:bg-forest hover:text-paper transition-colors shadow-retro-sm">
+                GITHUB ↗
+              </a>
+              <a href="https://laurissilva-atlas.henriquevale.dev" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 border border-forest bg-forest text-paper hover:bg-foliage transition-colors shadow-retro-sm">
+                DEMO ↗
+              </a>
+            </div>
           </div>
         </article>
 
@@ -599,7 +612,19 @@ export default function App() {
           </p>
 
           <div className="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-bark/30 font-mono text-[11px]">
-            <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">TECNOLOGIAS A CONFIRMAR</span>
+            <div className="flex flex-wrap gap-1.5">
+              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">Next.js</span>
+              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">Canvas</span>
+              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">Paged.js</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <a href="https://github.com/henriquevale-dev/folha-e-grao" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 border border-forest bg-paper text-forest hover:bg-forest hover:text-paper transition-colors shadow-retro-sm">
+                GITHUB ↗
+              </a>
+              <a href="https://folha-grao.henriquevale.dev" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 border border-forest bg-forest text-paper hover:bg-foliage transition-colors shadow-retro-sm">
+                DEMO ↗
+              </a>
+            </div>
           </div>
         </article>
 
@@ -642,7 +667,19 @@ export default function App() {
           </p>
 
           <div className="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-bark/30 font-mono text-[11px]">
-            <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">TECNOLOGIAS A CONFIRMAR</span>
+            <div className="flex flex-wrap gap-1.5">
+              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">WebAudio</span>
+              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">TypeScript</span>
+              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">Worklet</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <a href="https://github.com/henriquevale-dev/ecobotanica-dsp" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 border border-forest bg-paper text-forest hover:bg-forest hover:text-paper transition-colors shadow-retro-sm">
+                GITHUB ↗
+              </a>
+              <a href="https://ecobotanica.henriquevale.dev" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 border border-forest bg-forest text-paper hover:bg-foliage transition-colors shadow-retro-sm">
+                DEMO ↗
+              </a>
+            </div>
           </div>
         </article>
 
@@ -701,7 +738,20 @@ export default function App() {
           </p>
 
           <div className="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-bark/30 font-mono text-[11px]">
-            <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">TECNOLOGIAS E LICENÇA A CONFIRMAR</span>
+            <div className="flex flex-wrap gap-1.5">
+              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">TypeScript</span>
+              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">React Aria</span>
+              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">CSS Tokens</span>
+              <span className="px-1.5 py-0.5 bg-mist border border-bark/50 text-forest">MIT</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <a href="https://github.com/henriquevale-dev/herbario-ui" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 border border-forest bg-paper text-forest hover:bg-forest hover:text-paper transition-colors shadow-retro-sm">
+                GITHUB ↗
+              </a>
+              <a href="https://herbario-ui.henriquevale.dev" target="_blank" rel="noopener noreferrer" className="px-2.5 py-1 border border-forest bg-forest text-paper hover:bg-foliage transition-colors shadow-retro-sm">
+                DEMO ↗
+              </a>
+            </div>
           </div>
         </article>
 
