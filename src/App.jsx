@@ -190,7 +190,7 @@ export default function App() {
         </span>
         <div className="flex flex-col">
           <span className="font-mono text-xs sm:text-sm font-semibold tracking-tight text-forest mt-1">
-            DAVI COELHO ALMEIDA <span className="text-olive font-normal">// PORTIFÓLIO</span>
+            DAVI COELHO ALMEIDA <span className="text-olive font-normal">// PORTFÓLIO</span>
           </span>
         </div>
       </a>
